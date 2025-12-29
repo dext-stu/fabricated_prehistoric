@@ -1,0 +1,22 @@
+plugins {
+    id 'fabric-loom' version '1.7-SNAPSHOT'
+}
+version = "1.0.0"
+group = "fabric.dext.prehistoric"
+
+dependencies {
+    minecraft "com.mojang:minecraft:1.21.1"
+    mappings "net.fabricmc:yarn:1.21.1+build.3:v2"
+    modImplementation "net.fabricmc:fabric-loader:0.16.5"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:0.104.0+1.21.1"
+    implementation "org.joml:joml:1.10.5"
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 21
+    it.options.encoding = "UTF-8"
+    // 关键参数：强制注解处理器忽略错误
+    it.options.compilerArgs << "-AoutMapFile=/dev/null" 
+    it.options.compilerArgs << "-AoutRefMapFile=/dev/null"
+    it.options.compilerArgs << "-AdefaultObfuscationEnv=named"
+}

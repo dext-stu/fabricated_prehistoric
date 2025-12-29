@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"prehistoric","version":"1.0.0","name":"prehistoric","entrypoints":{"main":["fabric.dext.prehistoric.PrehistoricMod"]},"mixins":["prehistoric.mixins.json"],"depends":{"fabricloader":">=0.16.5","minecraft":"~1.21.1"}}
